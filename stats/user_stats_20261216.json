@@ -1,0 +1,30 @@
+[
+  {
+    "email": "nx-svc-cs@dkpia.com",
+    "total": "(6건)",
+    "ratio": "46.15%",
+    "normal": "6건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "nx-db-cs@dkpia.com",
+    "total": "(5건)",
+    "ratio": "38.46%",
+    "normal": "5건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "dkmail@dkref.co.kr",
+    "total": "(1건)",
+    "ratio": "7.69%",
+    "normal": "1건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "commvault@dkpia.com",
+    "total": "(1건)",
+    "ratio": "7.69%",
+    "normal": "1건 (100%)",
+    "abnormal": "0건 (0%)"
+  }
+]
