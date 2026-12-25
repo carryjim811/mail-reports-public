@@ -1,0 +1,58 @@
+[
+  {
+    "email": "hsjeong@dkis.co.kr",
+    "total": "(48건)",
+    "ratio": "53.93%",
+    "normal": "48건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "dkmail@dkref.co.kr",
+    "total": "(11건)",
+    "ratio": "12.36%",
+    "normal": "11건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "commvault@dkpia.com",
+    "total": "(8건)",
+    "ratio": "8.99%",
+    "normal": "8건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "yhs@dkref.co.kr",
+    "total": "(8건)",
+    "ratio": "8.99%",
+    "normal": "8건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "nx-svc-cs@dkpia.com",
+    "total": "(6건)",
+    "ratio": "6.74%",
+    "normal": "6건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "nx-db-cs@dkpia.com",
+    "total": "(5건)",
+    "ratio": "5.62%",
+    "normal": "5건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "noreply@dkis.co.kr",
+    "total": "(2건)",
+    "ratio": "2.25%",
+    "normal": "2건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "rebase@dkref.co.kr",
+    "total": "(1건)",
+    "ratio": "1.12%",
+    "normal": "1건 (100%)",
+    "abnormal": "0건 (0%)"
+  }
+]
