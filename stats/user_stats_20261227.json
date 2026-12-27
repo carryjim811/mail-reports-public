@@ -1,0 +1,37 @@
+[
+  {
+    "email": "kimjg@dkref.co.kr",
+    "total": "(17건)",
+    "ratio": "45.95%",
+    "normal": "17건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "commvault@dkpia.com",
+    "total": "(8건)",
+    "ratio": "21.62%",
+    "normal": "8건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "nx-svc-cs@dkpia.com",
+    "total": "(6건)",
+    "ratio": "16.22%",
+    "normal": "6건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "nx-db-cs@dkpia.com",
+    "total": "(5건)",
+    "ratio": "13.51%",
+    "normal": "5건 (100%)",
+    "abnormal": "0건 (0%)"
+  },
+  {
+    "email": "st.cho@dkdongshin.co.kr",
+    "total": "(1건)",
+    "ratio": "2.70%",
+    "normal": "1건 (100%)",
+    "abnormal": "0건 (0%)"
+  }
+]
